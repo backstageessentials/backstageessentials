@@ -46,6 +46,10 @@ index, the 404 page, and `sitemap.xml`.
 - `Larsen_CV_FINAL.pdf` (four pages) and `Larsen_Resume.pdf` (two pages)
 - `robots.txt`, `sitemap.xml` — the sitemap lists the seven sheets
 - `_redirects` — legacy Squarespace URLs, read by Cloudflare Pages
+- `_headers` — Cloudflare Pages security header (HSTS).
+- `_gn-index.html` — graphic novel version of the homepage. Noindex.
+- `_gn-av.html` — graphic novel version of the AV page. Noindex.
+- `_gn.css` — graphic novel visual language (panels, halftone, caption boxes).
 
 ## Deploying
 
