@@ -5,34 +5,67 @@ deploys automatically on every commit to `main`.
 
 ## Structure
 
-Seven sheets, all listed in `sitemap.xml`. Every sheet is an `index.html`
-inside its own folder, except the homepage, which sits at the root.
+Seven numbered sheets, three resource pages, and several unlisted pages.
+All pages are `index.html` inside their own folders, except the homepage,
+which sits at the root.
 
-| Sheet | Page | File |
+### Numbered sheets (sitemap)
+
+| Sheet | Page | URL |
 |---|---|---|
-| 1 | Home / index | `index.html` |
-| 2 | Backstage Essentials (the stagehand book) | `book/index.html` |
-| 3 | AV Installation (the second book) | `av-installation/index.html` |
-| 4 | AV and live event systems | `av/index.html` |
-| 5 | Teaching | `teaching/index.html` |
-| 6 | Lighting design | `lighting/index.html` |
-| 7 | Curriculum vitae | `cv/index.html` |
+| 1 | Home / index | `/` |
+| 2 | Backstage Essentials (the stagehand book) | `/book/` |
+| 3 | AV Installation (the second book) | `/av-installation/` |
+| 4 | AV and live event systems | `/av/` |
+| 5 | Teaching | `/teaching/` |
+| 6 | Lighting design | `/lighting/` |
+| 7 | Curriculum vitae | `/cv/` |
 
-Other pages, not in the sitemap:
+### Resource pages (sitemap)
+
+Three resource pages, each linked in every page's sheetnav as R1, R2, or R3.
+
+| Resource | Sheetnav label | URL |
+|---|---|---|
+| Stage safety basics | R1 | `/resources/stage-safety-basics/` |
+| AV installation basics | R2 | `/resources/av-installation-basics/` |
+| Lighting design 101 | R3 | `/resources/lighting-design-101/` |
+
+### Unlisted pages
+
+Not in the sitemap. Not linked from the main navigation.
 
 | Page | File | Notes |
 |---|---|---|
 | Accessibility statement | `accessibility/index.html` | Linked from every footer |
 | Course sheet | `course/index.html` | Unlisted, noindex |
-| Practice tools | `microsims/*.html` | Six drills, noindex |
+| Practice tools | `microsims/*.html` | Six interactive drills, noindex |
+  | `microsims/hazard-defense-match.html` | Hazard defense matching drill |
+  | `microsims/hazard-to-ppe.html` | Hazard to PPE matching drill |
+  | `microsims/lift-cost-calculator.html` | Lift cost calculator |
+  | `microsims/should-i-cross.html` | Should I cross? decision tool |
+  | `microsims/the-roles-flashcards.html` | The roles flashcards |
+  | `microsims/zone-flashcards.html` | Zone flashcards |
 | Error page | `404.html` | Served for missing URLs |
+| Graphic novel homepage | `_gn-index.html` | Noindex |
+| Graphic novel AV page | `_gn-av.html` | Noindex |
 
-**Every sheet is named `index.html`.** Uploading one to the wrong folder
-replaces a different page. Check the path, not the filename.
+## Sitemap
 
-Each sheet carries the same seven link nav and its own "N of 7" number. Adding
-or removing a sheet means editing the nav on every page, the homepage sheet
-index, the 404 page, and `sitemap.xml`.
+`sitemap.xml` lists the ten URLs: the seven numbered sheets and the three
+resource pages. Each entry includes `lastmod`, `changefreq`, and `priority`.
+
+## Outbound links
+
+Every numbered sheet and every resource page includes an "Industry standards
+and resources" section (or equivalent) linking to:
+
+- **OSHA** (`osha.gov`) — safety standards
+- **USITT** (`usitt.org`) — theatre guidelines and best practices
+- **AVIXA** (`avixa.org`) — AV certification resources
+
+Some pages also link to external publications (Rosco, Lee Filters, ETC)
+and to the three resource pages from the book pages.
 
 ## Everything else lives at the root
 
@@ -41,15 +74,17 @@ index, the 404 page, and `sitemap.xml`.
 - `share-card.jpg` — 1200x630 link preview image for Open Graph and Twitter
 - `plot-strega-detail.webp` — light plot detail on the homepage
 - `book-cover-art.webp` — cover art
+- `book-cover-temp.png` — temporary cover art
 - Production photographs: `west-side-story`, `spider-woman`, `the-birds`,
   `legacy-of-light`, `img-1775`, `img-1783`, `elf-jr` (all `.webp`)
 - `Larsen_CV_FINAL.pdf` (four pages) and `Larsen_Resume.pdf` (two pages)
-- `robots.txt`, `sitemap.xml` — the sitemap lists the seven sheets
+- `robots.txt`, `sitemap.xml` — the sitemap lists the seven sheets and
+  three resource pages
 - `_redirects` — legacy Squarespace URLs, read by Cloudflare Pages
-- `_headers` — Cloudflare Pages security header (HSTS).
+- `_headers` — Cloudflare Pages security header (HSTS)
 - `_gn-index.html` — graphic novel version of the homepage. Noindex.
 - `_gn-av.html` — graphic novel version of the AV page. Noindex.
-- `_gn.css` — graphic novel visual language (panels, halftone, caption boxes).
+- `_gn.css` — graphic novel visual language (panels, halftone, caption boxes)
 
 ## Deploying
 
@@ -81,5 +116,5 @@ that split.
 
 ## Images
 
-Keep production photographs under about 200 KB. Resize to 1600 px on the long
-edge and save as WebP at quality 84.
+Keep production photographs under about 200 KB. Resize to 1600 px on the
+long edge and save as WebP at quality 84.
