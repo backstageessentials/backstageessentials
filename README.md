@@ -73,8 +73,7 @@ and to the three resource pages from the book pages.
   `apple-touch-icon.png` — must stay at the root; the pages link to `/favicon.ico`
 - `share-card.jpg` — 1200x630 link preview image for Open Graph and Twitter
 - `plot-strega-detail.webp` — light plot detail on the homepage
-- `book-cover-art.webp` — cover art
-- `book-cover-temp.png` — temporary cover art
+- `book-cover-art.webp` — Routledge book cover (final design, released February 25, 2027)
 - Production photographs: `west-side-story`, `spider-woman`, `the-birds`,
   `legacy-of-light`, `img-1775`, `img-1783`, `elf-jr` (all `.webp`)
 - `Larsen_CV_FINAL.pdf` (four pages) and `Larsen_Resume.pdf` (two pages)
