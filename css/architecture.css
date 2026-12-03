@@ -394,3 +394,56 @@ a:focus-visible,
     flex: 1;
     min-width: 300px;
   }
+
+/* --------------------------------------------------------------
+   BOOK SHEETS
+   Shared by sheet 2 (Backstage Essentials) and sheet 3 (AV
+   Installation): the catalog card, the leader-dot contents list,
+   and the matted cover beside the opening prose.
+   -------------------------------------------------------------- */
+/* ---- catalog card ---- */
+  .card{
+    background:#FAF8F0;
+    width:min(680px,100%);
+    padding:30px 34px 44px;
+    position:relative;
+    box-shadow:0 2px 5px rgba(40,46,38,.18),0 12px 26px rgba(40,46,38,.10);
+    background-image:repeating-linear-gradient(to bottom,transparent 0 25px,rgba(51,70,110,.10) 25px 26px);
+    background-position:0 58px;
+    font-family:var(--mono);
+    font-size:13px;
+    line-height:26px;
+    color:var(--graphite);
+  }
+.card::after{  /* rod hole */
+    content:'';position:absolute;left:50%;bottom:11px;transform:translateX(-50%);
+    width:17px;height:17px;border-radius:50%;
+    background:var(--paper);box-shadow:inset 0 1px 2px rgba(40,46,38,.3);
+  }
+.card-id{
+    position:absolute;top:26px;left:34px;
+    font-size:11px;line-height:1.5;color:var(--blue);letter-spacing:.04em;
+  }
+.card-body{margin-left:124px}
+.card-main{font-weight:700;color:var(--blue)}
+.card-ind{display:block;padding-left:3.2em;text-indent:-3.2em}
+.card-tr{margin-top:26px;font-size:12px;color:var(--blue-2)}
+@media (max-width:620px){
+    .card{padding:26px 20px 42px}
+    .card-id{position:static;margin-bottom:14px}
+    .card-body{margin-left:0}
+  }
+/* ---- table of contents, leader dots ---- */
+  .toc{margin-top:18px;max-width:640px}
+.toc-row{display:flex;align-items:baseline;gap:9px;font-family:var(--mono);font-size:13.5px;padding:5px 0}
+.toc-no{color:var(--blue);font-weight:700;width:24px;flex:none;text-align:right}
+.toc-ttl{flex:none;color:var(--graphite)}
+.toc-dots{flex:1;border-bottom:1px dotted var(--blue-55);transform:translateY(-4px)}
+.toc-front .toc-no{color:var(--blue-2)}
+.toc-front .toc-ttl{color:var(--blue-2);font-style:italic}
+.mat-wrap{display:flex;gap:34px;align-items:flex-start;flex-wrap:wrap;margin-top:26px}
+.cover-mat{background:var(--mat);padding:10px;width:270px;flex:none;
+    box-shadow:0 2px 5px rgba(40,46,38,.17),0 10px 22px rgba(40,46,38,.09)}
+.cover-mat img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover}
+.cover-cap{font-family:var(--mono);font-size:11.5px;color:var(--blue-2);padding-top:9px;width:270px;flex:none}
+@media (max-width:700px){.cover-mat,.cover-cap{width:100%}}
