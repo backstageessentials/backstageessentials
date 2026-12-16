@@ -20,6 +20,7 @@ which sits at the root.
 | 5 | Teaching | `/teaching/` |
 | 6 | Lighting design | `/lighting/` |
 | 7 | Curriculum vitae | `/cv/` |
+| C | Online course (Foundations of Live Event Production, sold on Payhip) | `/course/` |
 
 ### Resource pages (sitemap)
 
