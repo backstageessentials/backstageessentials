@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Foundations of Live Event Production | Bill Larsen</title>
-<meta name="description" content="Backstage Essentials: Foundations of Live Event Production. Six units, 66 lessons, about 13 hours, self paced. Not open yet.">
+<meta name="description" content="Backstage Essentials: Foundations of Live Event Production. Six units, 66 lessons, about 13 hours, self paced. $99 introductory price through April 1, 2027.">
 <meta name="robots" content="noindex, nofollow">
 
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -20,28 +20,53 @@
 <link rel="stylesheet" href="/css/callouts.css">
 <style>
 /* --------------------------------------------------------------
-   Foundations of Live Event Production — rules used only here
+   Foundations of Live Event Production, rules used only here
 
    Not in the drawing set. No sheet number, not in the index, not
-   linked from any page, noindex. It exists so the course can be
-   looked at before it opens.
+   linked from any page, noindex. Laid out to match the course
+   page on Payhip (payhip.com/b/EZ7A2).
    -------------------------------------------------------------- */
-.hold{
-    display: inline-block;
-    font-family: var(--mono);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: .18em;
-    color: var(--red);
-    border: 2px solid var(--red);
-    padding: 7px 14px;
-    margin-bottom: 4px;
-  }
-.unit-no{
-    font-family: var(--mono);
-    font-weight: 700;
-    color: var(--blue);
-  }
+.c-hero{position:relative;margin:26px 0 0;min-height:420px;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;
+  background:#0f1a33 url(/course/hero.webp) center/cover no-repeat;border:1.5px solid var(--blue)}
+.c-hero::before{content:"";position:absolute;inset:0;background:rgba(10,16,34,.58)}
+.c-hero>div{position:relative;max-width:640px;padding:48px 24px}
+.c-hero h2{font-family:var(--text);font-size:clamp(30px,5vw,46px);line-height:1.1;font-weight:800;margin:0 0 16px;color:#fff}
+.c-hero p{font-size:17px;line-height:1.55;margin:0 0 26px;color:rgba(255,255,255,.92)}
+.c-btn{display:inline-block;font-family:var(--text);font-weight:700;font-size:17px;text-decoration:none;color:#fff;background:#2f4fd6;border-radius:999px;padding:14px 30px}
+.c-btn:hover,.c-btn:focus-visible{background:#2340b8;color:#fff}
+.c-band{background:#8e9be8;color:#0f1a33;font-family:var(--mono);font-size:14px;text-align:center;padding:11px 16px;border:1.5px solid var(--blue);border-top:0}
+.c-dark{background:#14203f;color:#fff;margin:34px 0 0;padding:40px 28px;border:1.5px solid var(--blue)}
+.c-dark h2{font-family:var(--text);font-size:28px;font-weight:800;text-align:center;margin:0 0 26px;color:#fff}
+.c-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 30px}
+.c-stats b{display:block;font-size:20px;margin-bottom:6px;color:#fff}
+.c-stats span{font-size:15px;line-height:1.5;color:rgba(255,255,255,.82)}
+.c-sec{margin:44px 0 0}
+.c-sec>h2{font-family:var(--text);font-size:28px;font-weight:800;color:var(--blue);margin:0 0 18px;text-align:center}
+.c-sec .body{max-width:720px;margin:0 auto}
+.c-units{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.c-units figure{margin:0;background:var(--mat);border:1.5px solid var(--blue)}
+.c-units img{display:block;width:100%;height:auto;aspect-ratio:10/7;object-fit:cover;border-bottom:1.5px solid var(--blue)}
+.c-units figcaption{padding:14px 16px 18px}
+.c-units h3{font-family:var(--text);font-size:17px;font-weight:800;color:var(--blue);margin:0 0 8px}
+.c-units p{font-size:15px;line-height:1.5;margin:0;color:var(--graphite)}
+.c-split{display:grid;grid-template-columns:260px 1fr;gap:36px;align-items:center;max-width:860px;margin:0 auto}
+.c-split.flip{grid-template-columns:1fr 220px}
+.c-split img{display:block;width:100%;height:auto;border:1.5px solid var(--blue)}
+.c-split h2{font-family:var(--text);font-size:26px;font-weight:800;color:var(--blue);margin:0 0 12px}
+.c-split p{font-size:16.5px;line-height:1.6;margin:0 0 10px}
+.c-price{max-width:420px;margin:0 auto;text-align:center;background:var(--mat);border:1.5px solid var(--blue);padding:28px 24px}
+.c-price .was{font-size:20px;color:var(--graphite);text-decoration:line-through;margin-right:10px}
+.c-price .now{font-family:var(--text);font-size:40px;font-weight:800;color:var(--blue)}
+.c-price p{font-size:15px;line-height:1.5;margin:10px 0 20px}
+.c-faq{max-width:760px;margin:0 auto;border-top:1.5px solid var(--blue)}
+.c-faq details{border-bottom:1.5px solid var(--blue)}
+.c-faq summary{cursor:pointer;font-family:var(--text);font-weight:700;font-size:17px;color:var(--blue);padding:16px 4px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.c-faq summary::-webkit-details-marker{display:none}
+.c-faq summary::after{content:"+";font-family:var(--mono);font-size:20px}
+.c-faq details[open] summary::after{content:"\2212"}
+.c-faq details p{margin:0 4px 16px;font-size:16px;line-height:1.55}
+@media (max-width:860px){.c-stats,.c-units{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.c-stats,.c-units{grid-template-columns:1fr}.c-split,.c-split.flip{grid-template-columns:1fr}.c-split img{max-width:240px}.c-hero{min-height:360px}}
 </style>
 </head>
 <body>
@@ -69,78 +94,122 @@
 
   <main id="content">
 
-  <div class="hold">NOT OPEN</div>
-  <div class="body">
-    <p>Backstage Essentials: Foundations of Live Event Production is built and not yet open for
-    enrolment. This sheet describes what it contains.</p>
-    <p>Live event work is mostly learned on the job. The crew around you is busy building a show
-    against a deadline, and nobody has time to explain the basics. The course explains them
-    first, following a show from the call to the last case on the truck.</p>
-  </div>
+  <section class="c-hero" aria-labelledby="c-hero-h">
+    <div>
+      <h2 id="c-hero-h">Walk into your first call ready.</h2>
+      <p>Backstage Essentials: Foundations of Live Event Production. Learn the names, the safety
+      rules, and the manners of a live event crew before anyone has to explain them to you.</p>
+      <a class="c-btn" href="https://payhip.com/b/EZ7A2">Enroll for $99</a>
+    </div>
+  </section>
+  <div class="c-band">Intro price $99 through April 1, 2027, then $149 &nbsp;&#8902;&nbsp; 66 lessons, about 13 hours, certificate of completion &nbsp;&#8902;&nbsp; Unit 1 is free. Try it first.</div>
 
-  <h2 class="head">The six units</h2>
-  <table class="certs">
-    <thead><tr><th scope="col">No.</th><th scope="col">Unit</th><th scope="col">Covers</th></tr></thead>
-    <tbody>
-      <tr><td class="c-code">1</td><td data-k="UNIT">Professional Foundation</td><td data-k="COVERS">The roles on a crew, radio call and response, PPE, safe lifting, what to bring, and how to act on the floor.</td></tr>
-      <tr><td class="c-code">2</td><td data-k="UNIT">Preproduction</td><td data-k="COVERS">Reading a call sheet, planning your arrival, and knowing which show document holds what.</td></tr>
-      <tr><td class="c-code">3</td><td data-k="UNIT">Load In</td><td data-k="COVERS">Reading the venue, handling road cases, fall zones, rigging hardware by sight, forklifts and lifts, and the order of a load in.</td></tr>
-      <tr><td class="c-code">4</td><td data-k="UNIT">Systems Build</td><td data-k="COVERS">Audio, lighting, and video gear by sight, tracing a signal, line check, and soundcheck.</td></tr>
-      <tr><td class="c-code">5</td><td data-k="UNIT">Show Day</td><td data-k="COVERS">Cues, headset and radio discipline, changeovers, emergencies, and working around performers.</td></tr>
-      <tr><td class="c-code">6</td><td data-k="UNIT">Strike and Wrap</td><td data-k="COVERS">Strike order, coiling and packing, reporting damaged gear, and the habits that get you called back.</td></tr>
-    </tbody>
-  </table>
+  <section class="c-dark" aria-labelledby="c-get">
+    <h2 id="c-get">What you get</h2>
+    <div class="c-stats">
+      <div><b>66 lessons</b><span>Written lessons, each with a practical exercise and a self check. Images and diagrams throughout. No video or audio.</span></div>
+      <div><b>6 units</b><span>In show order, from the call to the last case on the truck. A knowledge check ends every unit. Unit 1 is free, so you can try it before you pay.</span></div>
+      <div><b>About 13 hours</b><span>Work through it at your own pace. Three to four weeks at three to four hours a week is the suggested pace.</span></div>
+      <div><b>5 practice activities</b><span>Download each one and open it in a web browser.</span></div>
+      <div><b>A real final exam</b><span>100 questions drawn from a bank of 265. Pass at 80 percent. Retake it as often as you need.</span></div>
+      <div><b>Certificate of completion</b><span>Earned when you pass the final. It is not a certification and not an industry credential.</span></div>
+    </div>
+  </section>
 
-  <h2 class="head">What is in it</h2>
-  <div class="rail">
-    <div class="rail-row"><div class="rail-k">LESSONS</div><div><div class="rail-m">66 written lessons, each with a practical exercise and a self check. Images and diagrams throughout. No video or audio.</div></div></div>
-    <div class="rail-row"><div class="rail-k">KNOWLEDGE CHECKS</div><div><div class="rail-m">A scenario based knowledge check at the end of every unit.</div></div></div>
-    <div class="rail-row"><div class="rail-k">PRACTICE</div><div><div class="rail-m">Five interactive practice activities.</div></div></div>
-    <div class="rail-row"><div class="rail-k">FINAL</div><div><div class="rail-m">100 questions drawn at random from a bank of 265. 80 percent to pass. You can retake it.</div></div></div>
-    <div class="rail-row"><div class="rail-k">LENGTH</div><div><div class="rail-m">About 13 hours of work, self paced. Three to four weeks at three to four hours a week is the suggested pace.</div></div></div>
-    <div class="rail-row"><div class="rail-k">ON PASSING</div><div><div class="rail-m">A certificate of completion. It is not a certification and not an industry credential.</div></div></div>
-    <div class="rail-row"><div class="rail-k">PLATFORM</div><div><div class="rail-m">Payhip.</div></div></div>
-    <div class="rail-row"><div class="rail-k">PRICE</div><div><div class="rail-m">$99 introductory through 1 April 2027, then $149. One time purchase.</div></div></div>
-  </div>
+  <section class="c-sec" aria-labelledby="c-job">
+    <h2 id="c-job">Most of this job is learned on the job.</h2>
+    <div class="body">
+      <p>The crew around you is busy building a show against a deadline, and nobody has time to
+      explain the basics. This course explains them first.</p>
+      <p>You follow one show from the call to the last case on the truck, in six units, in order.</p>
+      <p><b>Who it is for:</b> aspiring stagehands, overhire crew, IATSE apprentices waiting on
+      their first dispatch, high school students looking at the trade, theater technicians,
+      volunteers, and career changers. You need to be sixteen or older and read English. No
+      experience needed.</p>
+    </div>
+  </section>
 
-  <h2 class="head">Who it is for</h2>
-  <div class="body">
-    <p>You are sixteen or older. You have no live event experience and you do not need any. You
-    read English.</p>
-    <p>Aspiring stagehands, overhire crew, IATSE apprentices waiting on a first dispatch, high
-    school students looking at the trade, theater technicians, volunteers, and career changers.</p>
-  </div>
+  <section class="c-sec" aria-labelledby="c-units">
+    <h2 id="c-units">Six units. One show, start to finish.</h2>
+    <div class="c-units">
+      <figure><img src="/the-birds.webp" alt="A small theater set lit in blue, seen from the house seats" width="800" height="560" loading="lazy"><figcaption><h3>Unit 1: Professional Foundation</h3><p>13 lessons. The roles on a crew, radio call and response, PPE, safe lifting, what to bring, and how to act on the floor.</p></figcaption></figure>
+      <figure><img src="/course/unit-2.webp" alt="A sample call sheet with load in, doors, show, and strike times" width="800" height="560" loading="lazy"><figcaption><h3>Unit 2: Preproduction</h3><p>7 lessons. Reading a call sheet, planning your arrival, and knowing which show document holds what.</p></figcaption></figure>
+      <figure><img src="/course/unit-3.webp" alt="A chain motor with its control cable" width="800" height="560" loading="lazy"><figcaption><h3>Unit 3: Load In</h3><p>13 lessons. Reading the venue, road cases, fall zones, rigging hardware by sight, lifts, and the order of a load in.</p></figcaption></figure>
+      <figure><img src="/av-video-switcher.webp" alt="A video switcher" width="800" height="560" loading="lazy"><figcaption><h3>Unit 4: Systems Build</h3><p>13 lessons. Audio, lighting, and video gear by sight, tracing a signal, line check, and soundcheck.</p></figcaption></figure>
+      <figure><img src="/spider-woman.webp" alt="Two actors on a lit stage during a performance" width="800" height="560" loading="lazy"><figcaption><h3>Unit 5: Show Day</h3><p>10 lessons. Cues, headset and radio discipline, changeovers, emergencies, and working around performers.</p></figcaption></figure>
+      <figure><img src="/course/unit-6.webp" alt="The end plate of a box truss section" width="800" height="560" loading="lazy"><figcaption><h3>Unit 6: Strike and Wrap</h3><p>10 lessons. Strike order, coiling and packing, reporting damaged gear, and the habits that get you called back.</p></figcaption></figure>
+    </div>
+  </section>
 
-  <h2 class="head">What it is not</h2>
-  <div class="body">
-    <p>It is not a substitute for hands on experience, an apprenticeship, or union training. It is
-    the foundation that helps you arrive prepared.</p>
-  </div>
+  <section class="c-sec">
+    <div class="c-split">
+      <img src="/course/bill.webp" alt="Bill Larsen" width="560" height="640" loading="lazy">
+      <div>
+        <h2>About the author</h2>
+        <p>I've worked in AV and live events for 36 years and taught it for 28. I wrote Backstage
+        Essentials so new crew members show up to their first call ready.</p>
+        <p><b>36 years in the field &middot; 28 years teaching &middot; AVIXA CTS</b></p>
+      </div>
+    </div>
+  </section>
 
-  <h2 class="head">Practice activities</h2>
-  <div class="body">
-    <p>All five run here. Four belong to unit 1 and one to unit 3.</p>
-  </div>
-  <div class="rail">
-    <div class="rail-row"><div class="rail-k">UNIT 1</div><div><div class="rail-t"><a href="/microsims/hazard-to-ppe.html">Hazard, Meet PPE</a></div><div class="rail-m">Matching hazards to protective equipment.</div></div></div>
-    <div class="rail-row"><div class="rail-k">UNIT 1</div><div><div class="rail-t"><a href="/microsims/hazard-defense-match.html">Hazard, Meet Defense</a></div><div class="rail-m">Matching hazards to controls.</div></div></div>
-    <div class="rail-row"><div class="rail-k">UNIT 1</div><div><div class="rail-t"><a href="/microsims/lift-cost-calculator.html">Solo or Team Lift?</a></div><div class="rail-m">Against the 50 pound team lift rule.</div></div></div>
-    <div class="rail-row"><div class="rail-k">UNIT 1</div><div><div class="rail-t"><a href="/microsims/the-roles-flashcards.html">Crew Roles Drill</a></div><div class="rail-m">Who does what on a call.</div></div></div>
-    <div class="rail-row"><div class="rail-k">UNIT 3</div><div><div class="rail-t"><a href="/microsims/zone-flashcards.html">Zone Flashcards</a></div><div class="rail-m">Venue zones and work areas.</div></div></div>
-  </div>
+  <section class="c-sec">
+    <div class="c-split flip">
+      <div>
+        <h2>The book</h2>
+        <p><b>Backstage Essentials: Skills for Stagehand Technicians in Live Event Production.</b></p>
+        <p>Routledge, February 2027. <a href="/book/">More about the book</a>.</p>
+      </div>
+      <img src="/course/book.webp" alt="Cover of Backstage Essentials" width="600" height="811" loading="lazy">
+    </div>
+  </section>
 
-  <h2 class="head">Questions</h2>
-  <div class="rail">
-    <div class="rail-row"><div class="rail-k">EXPERIENCE?</div><div><div class="rail-m">None needed.</div></div></div>
-    <div class="rail-row"><div class="rail-k">UNION TRAINING?</div><div><div class="rail-m">No. See What it is not.</div></div></div>
-    <div class="rail-row"><div class="rail-k">HOW LONG?</div><div><div class="rail-m">About 13 hours of work. You set the pace.</div></div></div>
-    <div class="rail-row"><div class="rail-k">IF I FAIL?</div><div><div class="rail-m">You can take it again.</div></div></div>
-    <div class="rail-row"><div class="rail-k">WHAT DO I NEED?</div><div><div class="rail-m">A web browser.</div></div></div>
-    <div class="rail-row"><div class="rail-k">CAPTIONS?</div><div><div class="rail-m">The course has no video or audio lessons, so it has no captions or transcripts. It has not been tested with a screen reader.</div></div></div>
-  </div>
+  <section class="c-sec" aria-labelledby="c-not">
+    <h2 id="c-not">What this course is not</h2>
+    <div class="body">
+      <p>It is not a substitute for hands on experience, an apprenticeship, or union training. It is
+      the foundation that helps you arrive prepared.</p>
+    </div>
+  </section>
 
-  <div class="body">
-    <p>To hear when it opens, write to
+  <section class="c-sec" aria-labelledby="c-plan">
+    <h2 id="c-plan">Enroll</h2>
+    <div class="c-price">
+      <span class="was">$149</span><span class="now">$99</span>
+      <p>Introductory price through April 1, 2027, then $149. One time purchase. Unit 1 is free to try first. The course runs on Payhip.</p>
+      <a class="c-btn" href="https://payhip.com/b/EZ7A2">Enroll for $99</a>
+    </div>
+  </section>
+
+  <section class="c-sec" aria-labelledby="c-try">
+    <h2 id="c-try">Try the practice activities</h2>
+    <div class="body">
+      <p>All five run here too. Four belong to unit 1 and one to unit 3.</p>
+    </div>
+    <div class="rail">
+      <div class="rail-row"><div class="rail-k">UNIT 1</div><div><div class="rail-t"><a href="/microsims/hazard-to-ppe.html">Hazard, Meet PPE</a></div><div class="rail-m">Matching hazards to protective equipment.</div></div></div>
+      <div class="rail-row"><div class="rail-k">UNIT 1</div><div><div class="rail-t"><a href="/microsims/hazard-defense-match.html">Hazard, Meet Defense</a></div><div class="rail-m">Matching hazards to controls.</div></div></div>
+      <div class="rail-row"><div class="rail-k">UNIT 1</div><div><div class="rail-t"><a href="/microsims/lift-cost-calculator.html">Solo or Team Lift?</a></div><div class="rail-m">Against the 50 pound team lift rule.</div></div></div>
+      <div class="rail-row"><div class="rail-k">UNIT 1</div><div><div class="rail-t"><a href="/microsims/the-roles-flashcards.html">Crew Roles Drill</a></div><div class="rail-m">Who does what on a call.</div></div></div>
+      <div class="rail-row"><div class="rail-k">UNIT 3</div><div><div class="rail-t"><a href="/microsims/zone-flashcards.html">Zone Flashcards</a></div><div class="rail-m">Venue zones and work areas.</div></div></div>
+    </div>
+  </section>
+
+  <section class="c-sec" aria-labelledby="c-q">
+    <h2 id="c-q">Questions</h2>
+    <div class="c-faq">
+      <details><summary>Do I need any experience?</summary><p>No.</p></details>
+      <details><summary>Is this union training?</summary><p>No. It is the foundation that helps you arrive prepared.</p></details>
+      <details><summary>How long does it take?</summary><p>About 13 hours of work. You set the pace.</p></details>
+      <details><summary>What if I fail the final?</summary><p>You can take it again. Each attempt draws 100 questions from the bank of 265.</p></details>
+      <details><summary>How do the practice activities work?</summary><p>You download each one and open it in a web browser.</p></details>
+      <details><summary>What do I need?</summary><p>A web browser.</p></details>
+      <details><summary>Are there captions?</summary><p>The course has no video or audio lessons, so it has no captions or transcripts. It has not been tested with a screen reader.</p></details>
+    </div>
+  </section>
+
+  <div class="body c-sec">
+    <p>Questions not answered here? Write to
     <a href="mailto:bill@backstageessentials.com">bill@backstageessentials.com</a>.</p>
   </div>
 
