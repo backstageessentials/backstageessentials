@@ -154,6 +154,8 @@
 .bookrec .ind{display:block;padding-left:2.4em;text-indent:-2.4em}
 .bookrec .ind.cta-row{padding-left:0;text-indent:0;margin-top:14px}
 @media (max-width:700px){.bookrow{transform:none}.bookcov{width:112px}}
+/* the side notes sit in the right 274px of the sheet from 1040px up; keep the book record clear of them */
+@media (min-width:1040px){html[data-paper="b"] .bookrow{margin-right:274px}}
 /* homepage only — the sheet has been handled */
   body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
     background-image:radial-gradient(circle at 20% 30%,rgba(0,0,0,.025) 0 1px,transparent 1px),
