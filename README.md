@@ -39,7 +39,6 @@ Not in the sitemap. Not linked from the main navigation.
 | Page | File | Notes |
 |---|---|---|
 | Accessibility statement | `accessibility/index.html` | Linked from every footer |
-| Course sheet | `course/index.html` | Unlisted, noindex |
 | Practice tools | `microsims/*.html` | Six interactive drills, noindex |
   | `microsims/hazard-defense-match.html` | Hazard defense matching drill |
   | `microsims/hazard-to-ppe.html` | Hazard to PPE matching drill |
@@ -53,8 +52,8 @@ Not in the sitemap. Not linked from the main navigation.
 
 ## Sitemap
 
-`sitemap.xml` lists the ten URLs: the seven numbered sheets and the three
-resource pages. Each entry includes `lastmod`, `changefreq`, and `priority`.
+`sitemap.xml` lists eleven URLs: the seven numbered sheets, the course
+sheet, and the three resource pages. Each entry includes `lastmod`, `changefreq`, and `priority`.
 
 ## Outbound links
 
@@ -74,12 +73,13 @@ and to the three resource pages from the book pages.
   `apple-touch-icon.png` — must stay at the root; the pages link to `/favicon.ico`
 - `share-card.jpg` — 1200x630 link preview image for Open Graph and Twitter
 - `plot-strega-detail.webp` — light plot detail on the homepage
-- `book-cover-art.webp` — Routledge book cover (final design, released February 25, 2027)
+- `book-cover-art.webp` — Routledge book cover (final design, released February 25, 2027),
+  full size. The pages show `book-cover-art-1000.webp`, a 1000 px copy.
 - Production photographs: `west-side-story`, `spider-woman`, `the-birds`,
   `legacy-of-light`, `img-1775`, `img-1783`, `elf-jr` (all `.webp`)
 - `Larsen_CV_FINAL.pdf` (four pages) and `Larsen_Resume.pdf` (two pages)
-- `robots.txt`, `sitemap.xml` — the sitemap lists the seven sheets and
-  three resource pages
+- `robots.txt`, `sitemap.xml` — the sitemap lists the seven sheets, the
+  course sheet, and three resource pages
 - `_redirects` — legacy Squarespace URLs, read by Cloudflare Pages
 - `_headers` — Cloudflare Pages security header (HSTS)
 - `_gn-index.html` — graphic novel version of the homepage. Noindex.
@@ -113,6 +113,12 @@ Fonts are self hosted in `fonts/`.
 The homepage is the marked-up working copy — drafting tape, a coffee ring, a
 stamp, elements a fraction off square. The interior sheets are clean. Keep
 that split.
+
+## Structured data
+
+The course page carries Course structured data (JSON-LD) with the $99
+price and `priceValidUntil` 2027-04-01. Change the price there when the
+intro price ends.
 
 ## Images
 
