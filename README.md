@@ -24,6 +24,8 @@ which sits at the root.
 
 ### Resource pages (sitemap)
 
+The hub page `/resources/` lists all of them. Every resource page's "resources" breadcrumb links to it, and it is in every sheetnav.
+
 Three resource pages, each linked in every page's sheetnav as R1, R2, or R3.
 
 | Resource | Sheetnav label | URL |
