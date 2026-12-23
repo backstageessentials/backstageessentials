@@ -131,3 +131,14 @@ intro price ends.
 
 Keep production photographs under about 200 KB. Resize to 1600 px on the
 long edge and save as WebP at quality 84.
+## Revisions (required on every change)
+
+The site is drawn like a set of sheets, so every change that goes live gets a revision mark. Bill's rule, December 23, 2026.
+
+1. Bump the rev letter of each sheet that changed, in the Sheet index on `/index.html`: the old letter goes in the struck `mk-del` span, the new letter follows it.
+2. Update that sheet's title block DATE: the old date in `mk-del`, today's date in `mk-fix`, in the form `23 DEC 26`.
+3. Add or update that sheet's row in the Revisions table on `/index.html`: sheet, title, new rev, date, and one plain line saying what changed. No em dashes.
+4. The index page's own title block date changes whenever the Revisions table does.
+5. Sheets without a rev letter (the resources guides) are covered by the Resources row. A new sheet starts at rev. A.
+
+Do it in the same pull request as the change.
