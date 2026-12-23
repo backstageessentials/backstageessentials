@@ -139,6 +139,6 @@ The site is drawn like a set of sheets, so every change that goes live gets a re
 2. Update that sheet's title block DATE: the old date in `mk-del`, today's date in `mk-fix`, in the form `23 DEC 26`.
 3. Add or update that sheet's row in the Revisions table on `/index.html`: sheet, title, new rev, date, and one plain line saying what changed. No em dashes.
 4. The index page's own title block date changes whenever the Revisions table does.
-5. The Sheet index lists sheets 2 to 7, the Online course (C), and Resources (R). The resources guides are covered by the Resources row. A new sheet starts at rev. A, with no struck letter.
+5. The Sheet index lists sheets 2 to 7, the Online course (C), and Resources (R). The resources guides have their own title blocks (date, no rev letter) and are covered by the Resources row. Update their title block date when a guide changes. A new sheet starts at rev. A, with no struck letter.
 
 Do it in the same pull request as the change.
