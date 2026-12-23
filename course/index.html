@@ -111,6 +111,15 @@
 .c-price .was{font-size:20px;color:var(--graphite);text-decoration:line-through;margin-right:10px}
 .c-price .now{font-family:var(--text);font-size:40px;font-weight:800;color:var(--blue)}
 .c-price p{font-size:15px;line-height:1.5;margin:10px 0 20px}
+.c-steps{list-style:none;counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:0;padding:0}
+.c-steps li{counter-increment:step;background:var(--mat);border:1.5px solid var(--blue);padding:18px 18px 20px;font-size:15px;line-height:1.5}
+.c-steps li::before{content:counter(step);display:block;font-family:var(--mono);font-size:22px;font-weight:700;color:var(--blue);margin-bottom:6px}
+.c-steps b{display:block;font-size:17px;color:var(--blue);margin-bottom:6px}
+.c-able{margin:0;padding-left:22px}
+.c-able li{font-size:16.5px;line-height:1.55;margin:0 0 8px}
+.c-guar{max-width:720px;margin:0 auto;text-align:center;background:var(--mat);border:1.5px solid var(--blue);padding:28px 24px}
+.c-guar h2{font-family:var(--text);font-size:26px;font-weight:800;color:var(--blue);margin:0 0 12px}
+.c-guar p{font-size:16.5px;line-height:1.6;margin:0}
 .c-faq{max-width:760px;margin:0 auto;border-top:1.5px solid var(--blue)}
 .c-faq details{border-bottom:1.5px solid var(--blue)}
 .c-faq summary{cursor:pointer;font-family:var(--text);font-weight:700;font-size:17px;color:var(--blue);padding:16px 4px;list-style:none;display:flex;justify-content:space-between;gap:16px}
@@ -119,7 +128,7 @@
 .c-faq details[open] summary::after{content:"\2212"}
 .c-faq details p{margin:0 4px 16px;font-size:16px;line-height:1.55}
 @media (max-width:860px){.c-stats,.c-units{grid-template-columns:1fr 1fr}}
-@media (max-width:620px){.c-stats,.c-units{grid-template-columns:1fr}.c-split,.c-split.flip{grid-template-columns:1fr}.c-split img{max-width:240px}.c-hero{min-height:360px}}
+@media (max-width:620px){.c-stats,.c-units,.c-steps{grid-template-columns:1fr}.c-split,.c-split.flip{grid-template-columns:1fr}.c-split img{max-width:240px}.c-hero{min-height:360px}}
 </style>
 </head>
 <body>
@@ -183,6 +192,31 @@
     </div>
   </section>
 
+  <section class="c-sec" aria-labelledby="c-how">
+    <h2 id="c-how">How it works</h2>
+    <ol class="c-steps">
+      <li><b>Try Unit 1 free.</b>Read it before you pay.</li>
+      <li><b>Work through the six units.</b>Go at your own pace. A knowledge check ends every unit.</li>
+      <li><b>Pass the final.</b>Score 80 percent and get your certificate of completion.</li>
+    </ol>
+  </section>
+
+  <section class="c-sec" aria-labelledby="c-able">
+    <h2 id="c-able">What you'll be able to do</h2>
+    <div class="body">
+      <ul class="c-able">
+        <li>Identify who to take direction from on a crew.</li>
+        <li>Communicate using standard radio call and response protocol.</li>
+        <li>Read a call sheet and find the call time, location, parking instructions, and required clothing.</li>
+        <li>Identify common rigging hardware by sight and name.</li>
+        <li>Recognize the boundary of a fall zone.</li>
+        <li>Trace an audio signal through a basic system and find the most likely point of failure.</li>
+        <li>Respond correctly to standby and go.</li>
+        <li>Coil a cable over under, then secure it and label it.</li>
+      </ul>
+    </div>
+  </section>
+
   <section class="c-sec" aria-labelledby="c-units">
     <h2 id="c-units">Six units. One show, start to finish.</h2>
     <div class="c-units">
@@ -226,11 +260,19 @@
     </div>
   </section>
 
+  <section class="c-sec" aria-labelledby="c-guar">
+    <div class="c-guar">
+      <h2 id="c-guar">30 day money back guarantee</h2>
+      <p>If the course isn't right for you, <a href="mailto:bill@backstageessentials.com">email me</a>
+      within 30 days of purchase, before you take the final, and I'll refund you in full.</p>
+    </div>
+  </section>
+
   <section class="c-sec" aria-labelledby="c-plan">
     <h2 id="c-plan">Enroll</h2>
     <div class="c-price">
       <span class="was">$149</span><span class="now">$99</span>
-      <p>Introductory price through April 1, 2027, then $149. One time purchase. The course runs on Payhip.</p>
+      <p>Introductory price through April 1, 2027, then $149. One time purchase for one person. The course runs on Payhip.</p>
       <a class="c-btn" href="https://payhip.com/order?link=EZ7A2&amp;pricing_plan=Q7zqQ6X3zg">Enroll for $99</a>
       <p style="margin:14px 0 0"><a href="https://payhip.com/b/EZ7A2">Try Unit 1 free first</a></p>
     </div>
@@ -253,11 +295,16 @@
   <section class="c-sec" aria-labelledby="c-q">
     <h2 id="c-q">Questions</h2>
     <div class="c-faq">
+      <details><summary>Can I try it first?</summary><p>Yes. Unit 1 is free.</p></details>
       <details><summary>Do I need any experience?</summary><p>No.</p></details>
       <details><summary>Is this union training?</summary><p>No. It is the foundation that helps you arrive prepared.</p></details>
+      <details><summary>Is it video?</summary><p>No. It is written lessons with pictures and diagrams.</p></details>
       <details><summary>How long does it take?</summary><p>About 17 hours of work. You set the pace.</p></details>
       <details><summary>What if I fail the final?</summary><p>You can take it again. Each attempt draws 100 questions from the bank of 265.</p></details>
       <details><summary>How do the practice activities work?</summary><p>You download each one and open it in a web browser.</p></details>
+      <details><summary>How do I get in after I buy?</summary><p>You set up an account with an email and password when you check out. After that, go to <a href="https://payhip.com/BackstageEssentialsLLC">my Payhip store</a>, click the person icon, and log in with the same email and password.</p></details>
+      <details><summary>Can my crew or class share it?</summary><p>One purchase covers one person. Companies, schools, and crews can buy seats at a group price. Email <a href="mailto:bill@backstageessentials.com">bill@backstageessentials.com</a> and tell me how many people you have.</p></details>
+      <details><summary>Can I get a refund?</summary><p>Yes. Email me within 30 days of purchase, before you take the final, and I'll refund you in full.</p></details>
       <details><summary>What do I need?</summary><p>A web browser.</p></details>
       <details><summary>Are there captions?</summary><p>The course has no video or audio lessons, so it has no captions or transcripts. It has not been tested with a screen reader.</p></details>
     </div>
