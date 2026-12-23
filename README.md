@@ -36,6 +36,8 @@ Three resource pages, each linked in every page's sheetnav as R1, R2, or R3.
 | Stagehand crew roles | hub only (no sheetnav label) | `/resources/stagehand-crew-roles/` |
 | How to read a call sheet | hub only | `/resources/how-to-read-a-call-sheet/` |
 | Radio call and response | hub only | `/resources/radio-call-and-response/` |
+| What to bring to your first call | hub only | `/resources/what-to-bring-to-a-stagehand-call/` |
+| Union and non union calls | hub only | `/resources/union-and-non-union-stagehand-calls/` |
 
 ### Unlisted pages
 
