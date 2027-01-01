@@ -84,7 +84,7 @@ and to the three resource pages from the book pages.
   full size. The pages show `book-cover-art-1000.webp`, a 1000 px copy.
 - Production photographs: `west-side-story`, `spider-woman`, `the-birds`,
   `legacy-of-light`, `img-1775`, `img-1783`, `elf-jr` (all `.webp`)
-- `Larsen_CV_FINAL.pdf` (four pages) and `Larsen_Resume.pdf` (two pages)
+- `Larsen_CV_FINAL.pdf` (five pages) and `Larsen_Resume.pdf` (two pages)
 - `robots.txt`, `sitemap.xml` — the sitemap lists the seven sheets, the
   course sheet, and three resource pages
 - `_redirects` — legacy Squarespace URLs, read by Cloudflare Pages
